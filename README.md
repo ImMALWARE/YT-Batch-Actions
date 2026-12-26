@@ -7,7 +7,7 @@
 <p>
   <img src="https://img.shields.io/badge/Manifest-V3-282828?style=flat-square" alt="Manifest V3" />
   <img src="https://img.shields.io/badge/Chrome-121%2B-4285F4?style=flat-square&logo=googlechrome&logoColor=white" alt="Chrome 121+" />
-  <img src="https://img.shields.io/badge/Firefox-128%2B-FF7139?style=flat-square&logo=firefoxbrowser&logoColor=white" alt="Firefox 128+" />
+  <img src="https://img.shields.io/badge/Firefox-140%2B-FF7139?style=flat-square&logo=firefoxbrowser&logoColor=white" alt="Firefox 140+" />
   <img src="https://img.shields.io/badge/Telemetry-Zero-2ea44f?style=flat-square" alt="Zero Telemetry" />
   <img src="https://img.shields.io/badge/License-MIT-blue?style=flat-square" alt="MIT License" />
 </p>
