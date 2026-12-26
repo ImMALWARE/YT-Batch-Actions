@@ -113,4 +113,6 @@ These work seamlessly even **without** turning on batch mode:
 
 ## 🌍 Translations
 
-Weblate connection is in progress.
+You can help translating extension to your language on Weblate: https://hosted.weblate.org/projects/yt-batch-actions/
+
+[![Translation status](https://hosted.weblate.org/widget/yt-batch-actions/yt-batch-actions/multi-auto.svg)](https://hosted.weblate.org/engage/yt-batch-actions/)
