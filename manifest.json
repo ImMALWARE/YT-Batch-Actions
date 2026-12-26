@@ -1,0 +1,86 @@
+{
+  "manifest_version": 3,
+  "name": "__MSG_ext_name__",
+  "description": "__MSG_ext_description__",
+  "author": "ImMALWARE",
+  "version": "0",
+  "default_locale": "en",
+  "minimum_chrome_version": "121",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "yt-batch-actions@ImMALWARE",
+      "strict_min_version": "128.0"
+    }
+  },
+  "icons": {
+    "16": "icons/16.png",
+    "24": "icons/24.png",
+    "32": "icons/32.png",
+    "48": "icons/48.png",
+    "96": "icons/96.png",
+    "128": "icons/128.png"
+  },
+  "action": {
+    "default_icon": {
+      "16": "icons/16.png",
+      "24": "icons/24.png",
+      "32": "icons/32.png",
+      "48": "icons/48.png"
+    },
+    "default_popup": "popup.html"
+  },
+  "permissions": [
+    "storage"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.youtube.com/*"
+      ],
+      "exclude_matches": [
+        "https://www.youtube.com/embed/*",
+        "https://www.youtube.com/error/*",
+        "https://www.youtube.com/howyoutubeworks/*",
+        "https://www.youtube.com/intl/*",
+        "https://www.youtube.com/kids/*",
+        "https://www.youtube.com/live_chat/*",
+        "https://www.youtube.com/pop-up-player/*",
+        "https://www.youtube.com/premium*"
+      ],
+      "js": [
+        "js/content.js"
+      ],
+      "run_at": "document_start"
+    },
+    {
+      "matches": [
+        "https://www.youtube.com/*"
+      ],
+      "exclude_matches": [
+        "https://www.youtube.com/embed/*",
+        "https://www.youtube.com/error/*",
+        "https://www.youtube.com/howyoutubeworks/*",
+        "https://www.youtube.com/intl/*",
+        "https://www.youtube.com/kids/*",
+        "https://www.youtube.com/live_chat/*",
+        "https://www.youtube.com/pop-up-player/*",
+        "https://www.youtube.com/premium*"
+      ],
+      "js": [
+        "js/main/constants.js",
+        "js/main/assets.js",
+        "js/main/styles.js",
+        "js/main/dom.js",
+        "js/main/state.js",
+        "js/main/adapters.js",
+        "js/main/youtube-api.js",
+        "js/main/actions.js",
+        "js/main/ui.js",
+        "js/main/keyboard.js",
+        "js/main/app.js"
+      ],
+      "run_at": "document_start",
+      "world": "MAIN"
+    }
+  ]
+}

@@ -1,0 +1,169 @@
+:root {
+  --yt-bg: #ffffff;
+  --yt-text-primary: #0f0f0f;
+  --yt-text-secondary: #606060;
+  --yt-divider: rgba(0, 0, 0, 0.1);
+  --yt-hover: rgba(0, 0, 0, 0.05);
+  --yt-active: rgba(0, 0, 0, 0.1);
+  --yt-chip-bg: rgba(0, 0, 0, 0.05);
+  --yt-switch-track: rgba(0, 0, 0, 0.3);
+  --yt-switch-thumb: #ffffff;
+  --yt-cta: #065fd4;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --yt-bg: #282828;
+    --yt-text-primary: #f1f1f1;
+    --yt-text-secondary: #aaaaaa;
+    --yt-divider: rgba(255, 255, 255, 0.12);
+    --yt-hover: rgba(255, 255, 255, 0.1);
+    --yt-active: rgba(255, 255, 255, 0.16);
+    --yt-chip-bg: rgba(255, 255, 255, 0.1);
+    --yt-switch-track: rgba(255, 255, 255, 0.32);
+    --yt-switch-thumb: #f1f1f1;
+    --yt-cta: #3ea6ff;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  min-width: 312px;
+  max-width: 360px;
+  background-color: var(--yt-bg);
+  color: var(--yt-text-primary);
+  font-family: Roboto, Arial, system-ui, -apple-system, sans-serif;
+  font-size: 14px;
+  line-height: 20px;
+  user-select: none;
+  -webkit-font-smoothing: antialiased;
+}
+
+.settings > header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 16px;
+  border-bottom: 1px solid var(--yt-divider);
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 15px;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+}
+
+.brand > svg {
+  flex-shrink: 0;
+  display: block;
+  pointer-events: none;
+}
+
+.shortcut {
+  font-family: inherit;
+  font-size: 11px;
+  font-weight: 500;
+  line-height: 16px;
+  color: var(--yt-text-secondary);
+  background-color: var(--yt-chip-bg);
+  border-radius: 6px;
+  padding: 2px 7px;
+  white-space: nowrap;
+}
+
+.settings > ul {
+  margin: 0;
+  padding: 8px 0;
+  list-style: none;
+}
+
+.settings > ul > li > label {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  min-height: 44px;
+  padding: 8px 16px;
+  cursor: pointer;
+  transition: background-color 0.12s ease;
+}
+
+.settings > ul > li > label:hover {
+  background-color: var(--yt-hover);
+}
+
+.settings > ul > li > label:active {
+  background-color: var(--yt-active);
+}
+
+.label {
+  flex: 1;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 20px;
+  color: var(--yt-text-primary);
+}
+
+.switch {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+  width: 36px;
+  height: 20px;
+}
+
+.switch > input {
+  position: absolute;
+  inset: 0;
+  margin: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.track {
+  position: relative;
+  display: block;
+  width: 36px;
+  height: 20px;
+  border-radius: 10px;
+  background-color: var(--yt-switch-track);
+  transition: background-color 0.18s cubic-bezier(0.4, 0, 0.2, 1);
+  pointer-events: none;
+}
+
+.track::after {
+  content: "";
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background-color: var(--yt-switch-thumb);
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+  transition: transform 0.18s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.switch > input:checked + .track {
+  background-color: var(--yt-cta);
+}
+
+.switch > input:checked + .track::after {
+  transform: translateX(16px);
+  background-color: #ffffff;
+}
+
+.switch > input:focus-visible + .track {
+  outline: 2px solid var(--yt-cta);
+  outline-offset: 2px;
+}

@@ -1,0 +1,44 @@
+name: Build & Release
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-slim
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Validate, build and release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          for f in js/*.js js/main/*.js; do node --check "$f"; done
+          for f in manifest.json _locales/*/messages.json; do jq empty "$f"; done
+
+          BASE=$(date -u +"%Y.%m.%d")
+          MBASE=$(date -u +"%Y.%-m.%-d")
+          TAG="$BASE"; MVER="$MBASE"; N=1
+          while git rev-parse -q --verify "refs/tags/$TAG" >/dev/null; do
+            TAG="${BASE}.${N}"; MVER="${MBASE}.${N}"; N=$((N + 1))
+          done
+
+          mkdir -p dist/chrome
+          cp -r _locales css icons js popup.html dist/chrome/
+          rm -f dist/chrome/icons/icon.svg
+
+          jq --arg v "$MVER" --arg vn "$TAG" \
+            '.version = $v | .version_name = $vn | del(.browser_specific_settings)' \
+            manifest.json > dist/chrome/manifest.json
+
+          (cd dist/chrome && zip -qr "../yt-batch-actions-chrome-${TAG}.zip" .)
+
+          gh release create "$TAG" \
+            "dist/yt-batch-actions-chrome-${TAG}.zip" \
+            --title "$TAG" \
+            --generate-notes

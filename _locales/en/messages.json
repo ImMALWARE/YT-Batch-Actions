@@ -1,0 +1,154 @@
+{
+  "ext_name": {
+    "message": "YT Batch Actions",
+    "description": "Extension name displayed in browser UI and YouTube header tooltip"
+  },
+  "ext_description": {
+    "message": "Select, move, sort, and copy multiple videos in YouTube playlists faster and easier.",
+    "description": "Extension description shown in the browser extensions manager"
+  },
+  "option_preserve_selection": {
+    "message": "Keep selection after copying or adding",
+    "description": "Popup checkbox option: keep videos selected after adding them to a playlist/queue or pasting"
+  },
+  "option_skip_removal_confirm": {
+    "message": "Remove videos without confirmation",
+    "description": "Popup checkbox option: skip the confirmation prompt before deleting videos"
+  },
+  "option_find_duplicates_from_end": {
+    "message": "Find duplicates starting from the end",
+    "description": "Popup checkbox option: scan playlists backwards when selecting duplicate videos"
+  },
+  "option_restore_classic_grid": {
+    "message": "Restore classic videos and Shorts per row",
+    "description": "Popup toggle option: restore the classic denser number of videos and Shorts per row on YouTube grids and shelves"
+  },
+  "bar_close": {
+    "message": "Close",
+    "description": "Tooltip for the close button on the floating action bar"
+  },
+  "bar_selected_label": {
+    "message": "selected",
+    "description": "Word shown next to the selected videos counter on the action bar (e.g. '3 / 20 selected')"
+  },
+  "bar_loaded_label": {
+    "message": "loaded",
+    "description": "Word shown next to the loading percentage on the action bar while loading all videos (e.g. '25% loaded')"
+  },
+  "bar_select_all": {
+    "message": "Select all videos",
+    "description": "Tooltip for the select-all button on the floating action bar"
+  },
+  "bar_deselect_all": {
+    "message": "Deselect all videos",
+    "description": "Tooltip for the deselect-all button on the floating action bar"
+  },
+  "menu_add_to_queue": {
+    "message": "Add to queue",
+    "description": "Action menu item: add selected videos to the YouTube playback queue"
+  },
+  "menu_add_to_watch_later": {
+    "message": "Save to Watch later",
+    "description": "Action menu item: add selected videos to the Watch Later playlist"
+  },
+  "menu_add_to_playlist": {
+    "message": "Save to playlist",
+    "description": "Action menu item: open the Save to playlist dialog for selected videos"
+  },
+  "menu_mark_as_watched": {
+    "message": "Mark as watched",
+    "description": "Menu item in both YouTube's video menu and the batch action menu: mark video(s) as watched in YouTube history"
+  },
+  "menu_copy_link": {
+    "message": "Copy link",
+    "description": "Menu item in YouTube's video menu: copy a clean video link without tracking parameters"
+  },
+  "menu_remove_from_list": {
+    "message": "Remove from this list",
+    "description": "Action menu item: remove selected videos from the current playlist, Watch Later, Liked videos, or History"
+  },
+  "menu_move_to_top": {
+    "message": "Move to top",
+    "description": "Action menu item: move selected videos to the top of the current playlist"
+  },
+  "menu_move_to_bottom": {
+    "message": "Move to bottom",
+    "description": "Action menu item: move selected videos to the bottom of the current playlist"
+  },
+  "menu_move_after_focused": {
+    "message": "Move here",
+    "description": "Context menu item: move selected videos right after the right-clicked video"
+  },
+  "menu_reverse_order": {
+    "message": "Reverse order",
+    "description": "Action menu item: reverse the order of a contiguous block of selected videos"
+  },
+  "menu_select_duplicates": {
+    "message": "Select duplicates",
+    "description": "Action menu item: select duplicate videos in the current playlist"
+  },
+  "menu_select_unavailable": {
+    "message": "Select unavailable videos",
+    "description": "Action menu item: select deleted or private videos in the current playlist"
+  },
+  "menu_select_fully_watched": {
+    "message": "Select fully watched",
+    "description": "Action menu item: select only videos watched to 100%"
+  },
+  "menu_load_entire_playlist": {
+    "message": "Load entire playlist",
+    "description": "Action menu item: load all remaining videos in the current playlist"
+  },
+  "menu_load_entire_history": {
+    "message": "Load entire history",
+    "description": "Action menu item: load all remaining items in watch history"
+  },
+  "menu_load_entire_page": {
+    "message": "Load entire page",
+    "description": "Action menu item: load all remaining videos on the current YouTube page"
+  },
+  "menu_copy": {
+    "message": "Copy",
+    "description": "Action menu item: copy selected video IDs to the internal clipboard"
+  },
+  "menu_cut": {
+    "message": "Cut",
+    "description": "Action menu item: copy selected video IDs and remove them from the current list"
+  },
+  "menu_paste": {
+    "message": "Paste",
+    "description": "Action menu item: paste videos from the internal clipboard into the current playlist"
+  },
+  "confirm_remove_videos": {
+    "message": "Are you sure you want to remove the selected videos from this list?",
+    "description": "Browser confirmation prompt displayed before removing selected videos"
+  },
+  "toast_no_duplicates": {
+    "message": "No duplicates found",
+    "description": "Toast message shown when no duplicate videos were found"
+  },
+  "toast_no_unavailable": {
+    "message": "No unavailable videos found",
+    "description": "Toast message shown when no unavailable videos were found"
+  },
+  "toast_no_fully_watched": {
+    "message": "No fully watched videos found",
+    "description": "Toast message shown when no 100% watched videos were found"
+  },
+  "toast_already_removed": {
+    "message": "Video already removed",
+    "description": "Error toast shown when YouTube reports a video was already removed"
+  },
+  "toast_invalid_data": {
+    "message": "Invalid data",
+    "description": "Fallback error toast shown when a playlist request fails"
+  },
+  "toast_marked_as_watched": {
+    "message": "Marked as watched",
+    "description": "Confirmation toast shown after marking video(s) as watched"
+  },
+  "toast_link_copied": {
+    "message": "Link copied",
+    "description": "Confirmation toast shown after copying a clean video link to the clipboard"
+  }
+}

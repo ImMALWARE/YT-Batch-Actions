@@ -1,0 +1,116 @@
+{
+  "ext_name": {
+    "message": "YT Batch Actions"
+  },
+  "ext_description": {
+    "message": "Выделяйте, перемещайте, сортируйте и копируйте сразу несколько видео в плейлистах YouTube."
+  },
+  "option_preserve_selection": {
+    "message": "Сохранять выделение после действий"
+  },
+  "option_skip_removal_confirm": {
+    "message": "Удалять без подтверждения"
+  },
+  "option_find_duplicates_from_end": {
+    "message": "Искать дубликаты с конца списка"
+  },
+  "option_restore_classic_grid": {
+    "message": "Вернуть прежнее число видео и Shorts в ряду"
+  },
+  "bar_close": {
+    "message": "Закрыть"
+  },
+  "bar_selected_label": {
+    "message": "выбрано"
+  },
+  "bar_loaded_label": {
+    "message": "загружено"
+  },
+  "bar_select_all": {
+    "message": "Выбрать все видео"
+  },
+  "bar_deselect_all": {
+    "message": "Снять выделение со всех"
+  },
+  "menu_add_to_queue": {
+    "message": "Добавить в очередь"
+  },
+  "menu_add_to_watch_later": {
+    "message": "Сохранить в «Смотреть позже»"
+  },
+  "menu_add_to_playlist": {
+    "message": "Сохранить в плейлист"
+  },
+  "menu_mark_as_watched": {
+    "message": "Отметить как просмотренное"
+  },
+  "menu_copy_link": {
+    "message": "Копировать ссылку"
+  },
+  "menu_remove_from_list": {
+    "message": "Удалить из этого списка"
+  },
+  "menu_move_to_top": {
+    "message": "Переместить в начало"
+  },
+  "menu_move_to_bottom": {
+    "message": "Переместить в конец"
+  },
+  "menu_move_after_focused": {
+    "message": "Переместить сюда"
+  },
+  "menu_reverse_order": {
+    "message": "Развернуть порядок"
+  },
+  "menu_select_duplicates": {
+    "message": "Выделить дубликаты"
+  },
+  "menu_select_unavailable": {
+    "message": "Выделить недоступные видео"
+  },
+  "menu_select_fully_watched": {
+    "message": "Выделить полностью просмотренные"
+  },
+  "menu_load_entire_playlist": {
+    "message": "Загрузить весь плейлист"
+  },
+  "menu_load_entire_history": {
+    "message": "Загрузить всю историю"
+  },
+  "menu_load_entire_page": {
+    "message": "Загрузить всю страницу"
+  },
+  "menu_copy": {
+    "message": "Копировать"
+  },
+  "menu_cut": {
+    "message": "Вырезать"
+  },
+  "menu_paste": {
+    "message": "Вставить"
+  },
+  "confirm_remove_videos": {
+    "message": "Вы уверены, что хотите удалить выбранные видео из этого списка?"
+  },
+  "toast_no_duplicates": {
+    "message": "Дубликаты не найдены"
+  },
+  "toast_no_unavailable": {
+    "message": "Недоступные видео не найдены"
+  },
+  "toast_no_fully_watched": {
+    "message": "Полностью просмотренные видео не найдены"
+  },
+  "toast_already_removed": {
+    "message": "Видео уже удалено"
+  },
+  "toast_invalid_data": {
+    "message": "Неверные данные"
+  },
+  "toast_marked_as_watched": {
+    "message": "Отмечено как просмотренное"
+  },
+  "toast_link_copied": {
+    "message": "Ссылка скопирована"
+  }
+}
