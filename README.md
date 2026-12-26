@@ -1,6 +1,6 @@
-<img align="right" src="icons/128.png" width="96" height="96" alt="YT Batch Actions logo" />
-
 # YT Batch Actions
+
+<img align="right" src="icons/128.png" width="76" height="76" alt="YT Batch Actions logo" />
 
 **Select, reorder, clean up, copy, and manage multiple YouTube videos at once**
 
@@ -11,6 +11,8 @@
   <img src="https://img.shields.io/badge/Telemetry-Zero-2ea44f?style=flat-square" alt="Zero Telemetry" />
   <img src="https://img.shields.io/badge/License-MIT-blue?style=flat-square" alt="MIT License" />
 </p>
+
+<br clear="right" />
 
 <p align="center">
   <img src="img/1.png" alt="YT Batch Actions on YouTube Home with batch selection and action menu" width="900" />
