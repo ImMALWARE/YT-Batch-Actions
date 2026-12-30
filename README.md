@@ -38,16 +38,12 @@ Made to feel like a native part of YouTube itself.
 ---
 
 ## 📦 Install
-Publishing in extension stores is in progress. Right now you can install it manually from [Releases](../../releases/latest).
 
 ### Chromium browsers (Chrome, Vivaldi, Brave, Edge)
-1. Download `yt-batch-actions-chrome-*.zip` from the [latest release](../../releases/latest) and extract it to a permanent folder.
-2. Open `chrome://extensions`
-3. Enable **Developer mode** in the top-right corner.
-4. Drag the zip file onto the `chrome://extensions` page to install it.
+https://chromewebstore.google.com/detail/yt-batch-actions/chlpkmnedicbmgdofobobelondpcchgp
 
 ### Firefox
-Publishing in Firefox Add-ons is in progress.
+https://addons.mozilla.org/ru/firefox/addon/yt-batch-actions/
 
 ---
 
